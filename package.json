@@ -8,7 +8,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.22.0",
+      "version": "12.24.0",
       "onFail": "download"
     }
   },
@@ -39,10 +39,10 @@
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "nano-staged": "^1.0.2",
     "sharp": "^0.35.5",
     "simple-git-hooks": "^2.14.0",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   }
 }
