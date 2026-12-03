@@ -41,8 +41,8 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "nano-staged": "^1.0.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "simple-git-hooks": "^2.14.0",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.169.1"
   }
 }
