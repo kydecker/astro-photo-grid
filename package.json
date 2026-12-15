@@ -8,7 +8,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.24.0",
+      "version": "12.29.0",
       "onFail": "download"
     }
   },
@@ -32,17 +32,17 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fancyapps/ui": "^6.1.15",
-    "astro": "^7.4.13",
+    "astro": "^7.5.0",
     "smartypants": "^0.2.2",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "nano-staged": "^1.0.2",
     "sharp": "^0.35.6",
     "simple-git-hooks": "^2.14.0",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.173.1"
   }
 }
