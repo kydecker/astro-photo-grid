@@ -207,7 +207,7 @@ importers:
         version: 6.0.3
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.10
+        specifier: ^2.6.11
         version: 2.6.11
       nano-staged:
         specifier: ^1.0.2
